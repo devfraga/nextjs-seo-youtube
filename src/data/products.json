@@ -1,0 +1,287 @@
+{
+  "products": [
+    {
+      "id": "rtx-4090",
+      "slug": "rtx-4090",
+      "name": "NVIDIA GeForce RTX 4090 24GB",
+      "price": 1599,
+      "originalPrice": 1799,
+      "description": "A placa de vídeo mais potente do mercado com 24GB de VRAM GDDR6X. Ideal para gaming em 4K, streaming e renderização profissional.",
+      "shortDescription": "Placa de vídeo top de linha com 24GB VRAM para gaming 4K e renderização",
+      "category": "Placas de Vídeo",
+      "brand": "NVIDIA",
+      "inStock": true,
+      "rating": 4.9,
+      "reviews": 3247,
+      "image": "/images/rtx-4090.jpg",
+      "features": [
+        "24GB GDDR6X VRAM",
+        "Ray Tracing e DLSS 3.0",
+        "384-bit Memory Bus",
+        "Boost Clock: 2520 MHz",
+        "Consumo: 450W",
+        "PCIe 4.0 x16"
+      ],
+      "specifications": {
+        "memory": "24GB GDDR6X",
+        "coreClock": "2230 MHz",
+        "boostClock": "2520 MHz",
+        "cudaCores": "16384",
+        "memoryBus": "384-bit",
+        "powerConsumption": "450W",
+        "connectors": ["3x DisplayPort 1.4a", "1x HDMI 2.1"]
+      }
+    },
+    {
+      "id": "ryzen-9-7950x",
+      "slug": "ryzen-9-7950x",
+      "name": "AMD Ryzen 9 7950X 16-Core",
+      "price": 699,
+      "originalPrice": 799,
+      "description": "Processador AMD de 16 núcleos e 32 threads, perfeito para gaming, streaming e produtividade. Arquitetura Zen 4 com suporte a DDR5.",
+      "shortDescription": "Processador 16-core/32-thread com arquitetura Zen 4 e suporte DDR5",
+      "category": "Processadores",
+      "brand": "AMD",
+      "inStock": true,
+      "rating": 4.8,
+      "reviews": 2156,
+      "image": "/images/ryzen-9-7950x.jpg",
+      "features": [
+        "16 Cores / 32 Threads",
+        "Base Clock: 4.5 GHz",
+        "Boost Clock: 5.7 GHz",
+        "Socket AM5",
+        "TDP: 170W",
+        "Suporte DDR5-5200"
+      ],
+      "specifications": {
+        "cores": 16,
+        "threads": 32,
+        "baseClock": "4.5 GHz",
+        "boostClock": "5.7 GHz",
+        "socket": "AM5",
+        "tdp": "170W",
+        "l3Cache": "64MB"
+      }
+    },
+    {
+      "id": "intel-i9-14900k",
+      "slug": "intel-i9-14900k",
+      "name": "Intel Core i9-14900K",
+      "price": 589,
+      "originalPrice": 649,
+      "description": "Processador Intel de 14ª geração com 24 núcleos (8P+16E) e 32 threads. Excelente performance para gaming e multitarefa.",
+      "shortDescription": "Processador Intel 24-core de 14ª geração com performance excepcional",
+      "category": "Processadores",
+      "brand": "Intel",
+      "inStock": true,
+      "rating": 4.7,
+      "reviews": 1892,
+      "image": "/images/i9-14900k.jpg",
+      "features": [
+        "24 Cores (8P+16E) / 32 Threads",
+        "P-Core Base: 3.2 GHz",
+        "P-Core Turbo: 6.0 GHz",
+        "Socket LGA1700",
+        "TDP: 125W (Base) / 253W (Turbo)",
+        "Suporte DDR5-5600"
+      ],
+      "specifications": {
+        "pCores": 8,
+        "eCores": 16,
+        "threads": 32,
+        "pCoreBoost": "6.0 GHz",
+        "socket": "LGA1700",
+        "tdp": "125W",
+        "l3Cache": "36MB"
+      }
+    },
+    {
+      "id": "gskill-trident-z5",
+      "slug": "gskill-trident-z5",
+      "name": "G.Skill Trident Z5 RGB 32GB DDR5-6000",
+      "price": 189,
+      "originalPrice": 229,
+      "description": "Kit de memória RAM DDR5 de alta performance com RGB, ideal para gaming e overclock. Latência CL30 e design premium.",
+      "shortDescription": "RAM DDR5 32GB com RGB, 6000MHz e latência CL30",
+      "category": "Memória RAM",
+      "brand": "G.Skill",
+      "inStock": true,
+      "rating": 4.6,
+      "reviews": 1234,
+      "image": "/images/trident-z5.jpg",
+      "features": [
+        "32GB (2x16GB) DDR5",
+        "6000MHz (PC5-48000)",
+        "Latência: CL30-40-40-96",
+        "Voltagem: 1.35V",
+        "RGB Lighting Sync",
+        "Compatível Intel/AMD"
+      ],
+      "specifications": {
+        "capacity": "32GB",
+        "modules": "2x16GB",
+        "speed": "6000MHz",
+        "latency": "CL30-40-40-96",
+        "voltage": "1.35V",
+        "formFactor": "288-pin DIMM"
+      }
+    },
+    {
+      "id": "samsung-990-pro",
+      "slug": "samsung-990-pro",
+      "name": "Samsung 990 PRO 2TB NVMe SSD",
+      "price": 199,
+      "originalPrice": 249,
+      "description": "SSD NVMe PCIe 4.0 de alta performance com 2TB de capacidade. Velocidades de leitura até 7450 MB/s e escrita até 6900 MB/s.",
+      "shortDescription": "SSD NVMe 2TB PCIe 4.0 com velocidades de até 7450 MB/s",
+      "category": "Armazenamento",
+      "brand": "Samsung",
+      "inStock": true,
+      "rating": 4.8,
+      "reviews": 2789,
+      "image": "/images/990-pro.jpg",
+      "features": [
+        "2TB Capacidade",
+        "PCIe 4.0 x4 NVMe",
+        "Leitura: 7450 MB/s",
+        "Escrita: 6900 MB/s",
+        "DRAM Cache",
+        "Garantia: 5 anos / 1200 TBW"
+      ],
+      "specifications": {
+        "capacity": "2TB",
+        "interface": "PCIe 4.0 x4 NVMe 1.4",
+        "readSpeed": "7450 MB/s",
+        "writeSpeed": "6900 MB/s",
+        "formFactor": "M.2 2280",
+        "tbw": "1200 TBW"
+      }
+    },
+    {
+      "id": "asus-rog-strix-z790",
+      "slug": "asus-rog-strix-z790",
+      "name": "ASUS ROG Strix Z790-E Gaming",
+      "price": 449,
+      "originalPrice": 499,
+      "description": "Placa-mãe premium para Intel 13ª/14ª geração com suporte DDR5, múltiplos slots M.2, Wi-Fi 6E e RGB lighting.",
+      "shortDescription": "Placa-mãe Z790 premium com Wi-Fi 6E, DDR5 e múltiplos slots M.2",
+      "category": "Placas-Mãe",
+      "brand": "ASUS",
+      "inStock": true,
+      "rating": 4.7,
+      "reviews": 987,
+      "image": "/images/rog-strix-z790.jpg",
+      "features": [
+        "Socket LGA1700",
+        "Suporte DDR5 até 7800+",
+        "4x M.2 Slots PCIe 4.0",
+        "Wi-Fi 6E + Bluetooth 5.3",
+        "2.5Gb Ethernet",
+        "RGB Aura Sync"
+      ],
+      "specifications": {
+        "socket": "LGA1700",
+        "chipset": "Intel Z790",
+        "memorySlots": "4x DDR5",
+        "m2Slots": 4,
+        "pcieSlots": "1x PCIe 5.0 x16, 1x PCIe 4.0 x16",
+        "sataPorts": 6
+      }
+    },
+    {
+      "id": "corsair-rm1000x",
+      "slug": "corsair-rm1000x",
+      "name": "Corsair RM1000x 1000W 80+ Gold",
+      "price": 179,
+      "originalPrice": 199,
+      "description": "Fonte modular 1000W com certificação 80+ Gold. Silenciosa, eficiente e confiável para builds high-end.",
+      "shortDescription": "Fonte modular 1000W 80+ Gold totalmente silenciosa",
+      "category": "Fontes de Alimentação",
+      "brand": "Corsair",
+      "inStock": true,
+      "rating": 4.9,
+      "reviews": 3456,
+      "image": "/images/rm1000x.jpg",
+      "features": [
+        "1000W Potência",
+        "80+ Gold Certification",
+        "Modular Total",
+        "Zero RPM Mode",
+        "7 anos Garantia",
+        "Compatível ATX 3.0"
+      ],
+      "specifications": {
+        "wattage": "1000W",
+        "efficiency": "80+ Gold",
+        "modular": "Fully Modular",
+        "pfc": "Active PFC",
+        "protection": "OCP, OVP, UVP, OPP, SCP, OTP",
+        "warranty": "7 anos"
+      }
+    },
+    {
+      "id": "nzxt-kraken-z73",
+      "slug": "nzxt-kraken-z73",
+      "name": "NZXT Kraken Z73 RGB 360mm",
+      "price": 299,
+      "originalPrice": 349,
+      "description": "Water cooler AIO de 360mm com display LCD customizável. Excelente performance de refrigeração e estética premium.",
+      "shortDescription": "AIO 360mm com display LCD e refrigeração excepcional",
+      "category": "Refrigeração",
+      "brand": "NZXT",
+      "inStock": false,
+      "rating": 4.8,
+      "reviews": 1567,
+      "image": "/images/kraken-z73.jpg",
+      "features": [
+        "Radiador 360mm",
+        "Display LCD 2.36\"",
+        "Compatível Intel/AMD",
+        "Software CAM",
+        "RGB Lighting",
+        "Bomba Asetek 7ª Gen"
+      ],
+      "specifications": {
+        "radiatorSize": "360mm",
+        "display": "2.36\" LCD",
+        "compatibility": "Intel/AMD",
+        "pumpSpeed": "800-2800 RPM",
+        "fanSpeed": "500-2000 RPM",
+        "warranty": "6 anos"
+      }
+    },
+    {
+      "id": "corsair-4000d",
+      "slug": "corsair-4000d",
+      "name": "Corsair 4000D Airflow",
+      "price": 109,
+      "originalPrice": 129,
+      "description": "Gabinete mid-tower com excelente airflow e design moderno. Suporta placas-mãe ATX e refrigeração avançada.",
+      "shortDescription": "Gabinete mid-tower com excelente airflow e design premium",
+      "category": "Gabinetes",
+      "brand": "Corsair",
+      "inStock": true,
+      "rating": 4.7,
+      "reviews": 4321,
+      "image": "/images/4000d.jpg",
+      "features": [
+        "Mid-Tower ATX",
+        "Painel Frontal Mesh",
+        "2x Ventiladores 120mm",
+        "Suporte 360mm Radiador",
+        "Cable Management",
+        "Vidro Temperado"
+      ],
+      "specifications": {
+        "formFactor": "Mid-Tower",
+        "motherboardSupport": "ATX, mATX, ITX",
+        "maxGpuLength": "360mm",
+        "maxCpuCoolerHeight": "170mm",
+        "fanMounts": "6x 120mm ou 4x 140mm",
+        "weight": "7.8kg"
+      }
+    }
+  ]
+}
+
